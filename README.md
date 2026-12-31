@@ -1,63 +1,61 @@
-<!-- Header Banner -->
+<!-- Bespoke Animated Hero Banner — Option A: Obsidian × Electric Emerald & Champagne Gold -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B2E59,50:0E7C7B,100:14B8A6&height=210&section=header&text=Imam%20Hossain&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=Performance%20Marketer%20%7C%20Frontend%20%2B%20MarTech%20Developer&descAlignY=58&descSize=17&animation=fadeIn" width="100%" alt="Imam Hossain Banner" />
+  <img src="./assets/hero-banner.svg" width="100%" alt="Imam Hossain — Performance Marketer & Frontend/MarTech Engineer" />
 </div>
 
-<!-- Animated Tagline -->
-<div align="center">
-  <a href="https://github.com/imamhossainpro">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=14B8A6&center=true&vCenter=true&width=760&lines=Performance+Marketer+%E2%80%A2+Google+%26+Meta+Ads+Specialist;Server-Side+Tracking+%E2%80%A2+GTM+%E2%80%A2+GA4+%E2%80%A2+Stape+CAPI;Frontend+%26+MERN+Developer+%E2%80%A2+React+%E2%80%A2+TypeScript+%E2%80%A2+Node.js;Bridging+Code%2C+First-Party+Data+%26+AI+into+High+ROAS" alt="Typing SVG" />
-  </a>
-</div>
+<br />
 
-<!-- Social & Quick Connect -->
+<!-- Unified Matte Dark Quick Connect Bar -->
 <div align="center">
   <a href="https://www.linkedin.com/in/imamhossainpro/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-111820?style=for-the-badge&logo=linkedin&logoColor=34D399" alt="LinkedIn" />
   </a>
   <a href="https://www.facebook.com/imamhossai.Pro" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+    <img src="https://img.shields.io/badge/Facebook-111820?style=for-the-badge&logo=facebook&logoColor=34D399" alt="Facebook" />
   </a>
   <a href="https://github.com/imamhossainpro" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-111820?style=for-the-badge&logo=github&logoColor=FBBF24" alt="GitHub" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=imamhossainpro&color=0E7C7B&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=imamhossainpro&color=10B981&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
 </div>
-
-<!-- Optional: Email / Portfolio / Upwork যুক্ত করতে চাইলে নিচের লাইনগুলো আনকমেন্ট করে নিজের লিংক বসান -->
-<!--
-<div align="center">
-  <a href="mailto:your-email@gmail.com"><img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://your-portfolio-link.com"><img src="https://img.shields.io/badge/Portfolio-0B2E59?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-</div>
--->
 
 ---
 
-### ⚡ Who I Am — `growth_engineer.ts`
+### ⚡ Engineering × Growth — `growth_engineer.ts`
 
 ```ts
 const imamHossain = {
-  identity: "Performance Marketer & Frontend / MarTech Developer",
+  role: "Performance Marketer × Frontend & MarTech Engineer",
   edge: "Most marketers fear code; most developers ignore ROAS. I engineer both.",
-  growthStack: [
-    "AI-Driven Google Ads (Search, PMax, Shopping/GMC, Demand Gen)",
-    "Meta Ads (Andromeda Framework, Full-Funnel Scaling & CAPI)",
-    "Web Analytics & Server-Side Tracking (GTM, GA4, Stape/GCP, Consent Mode V2)",
-    "Conversion Rate Optimization (CRO), Technical SEO & AI Ads Automation",
-  ],
-  devStack: [
-    "React, Redux, TypeScript, JavaScript (ES6+), Tailwind CSS, SASS, HTML5/CSS3",
-    "Node.js, REST APIs, MongoDB/Mongoose & Custom DataLayer Implementations",
-    "WordPress, WooCommerce, Shopify Tracking & High-Speed Landing Pages",
-  ],
-  currentMission: "Building high-ROAS acquisition systems powered by clean code & first-party data",
+  paidMedia: ["Google Ads (Search, PMax, Shopping/GMC, Demand Gen)", "Meta Ads (Andromeda + CAPI)"],
+  tracking: ["GTM Web & Server Container", "GA4 Ecommerce DataLayer", "Stape/GCP", "Consent Mode V2"],
+  engineering: ["React", "Redux", "TypeScript", "JavaScript (ES6+)", "Node.js", "MongoDB", "Tailwind", "WP/Woo"],
+  focus: "Turning clean code, first-party data & AI automation into predictable ROAS",
 };
 ```
 
 ---
 
-### 🧠 Core Superpowers — Where Engineering Meets Revenue
+### 🔄 Full-Funnel Growth & Server-Side Tracking Pipeline
+
+<div align="center">
+  <img src="./assets/growth-architecture.svg" width="100%" alt="Full-Funnel Growth & Server-Side Tracking Pipeline" />
+</div>
+
+<details>
+  <summary><b>🔍 Click to inspect my 5-Step Paid Media &amp; Tracking Audit Playbook</b></summary>
+  <br />
+
+  1. **Data Integrity First:** Audit GTM Web/Server containers, custom JS DataLayer events, Consent Mode V2, and Meta CAPI Event Deduplication (`EMQ 8.5+`).
+  2. **Stop Wasted Ad Spend:** Eliminate broad-match leaks, irrelevant placements, broken GMC feeds, and unaligned bidding strategies.
+  3. **Landing Page & Funnel CRO:** Diagnose friction with GA4 funnel drop-offs, Microsoft Clarity heatmaps, and Core Web Vitals speed fixes directly in code.
+  4. **Full-Funnel Creative & Scaling:** Structure TOF–MOF–BOF campaigns (Google Search/PMax + Meta Andromeda) with data-driven creative testing (Hook/Hold Rate).
+  5. **Automated Executive Reporting:** Deliver automated Looker Studio dashboards and AI-assisted weekly performance insights focused on **ROAS, MER & CPA**.
+</details>
+
+---
+
+### 🧠 Core Superpowers — Equal Mastery of Growth & Code
 
 | 📈 Performance Marketing & Analytics | 💻 Web Engineering & MarTech |
 | :--- | :--- |
@@ -68,36 +66,25 @@ const imamHossain = {
 
 ---
 
-### 🔄 My Growth & Tracking Engineering Architecture
+### 🛠️ Tech & MarTech Stack
 
-```mermaid
-flowchart LR
-    A["🎯 Paid Media<br/>Google & Meta Ads"] --> B["⚡ Web & CRO<br/>React • WP • Funnels"]
-    B --> C["📡 First-Party Data<br/>GTM • Stape CAPI"]
-    C --> D["📊 Analytics & AI<br/>GA4 • Looker • AI"]
-    D --> E["📈 Scalable Growth<br/>High ROAS • Low CPA"]
-```
-
----
-
-### 🛠️ Marketing, Analytics & Automation Stack
-
+<!-- Unified Matte Dark Badges (Obsidian Base + Emerald & Gold Logos) -->
 <div align="center">
-  <img src="https://img.shields.io/badge/Google%20Ads-4285F4?style=for-the-badge&logo=googleads&logoColor=white" alt="Google Ads" />
-  <img src="https://img.shields.io/badge/Meta%20Ads-0668E1?style=for-the-badge&logo=meta&logoColor=white" alt="Meta Ads" />
-  <img src="https://img.shields.io/badge/Google%20Analytics%204-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="GA4" />
-  <img src="https://img.shields.io/badge/Google%20Tag%20Manager-246FDB?style=for-the-badge&logo=googletagmanager&logoColor=white" alt="GTM" />
-  <img src="https://img.shields.io/badge/Server--Side%20Tracking-0E7C7B?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Server-Side Tracking" />
-  <img src="https://img.shields.io/badge/Looker%20Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white" alt="Looker Studio" />
-  <img src="https://img.shields.io/badge/CRO%20%26%20Funnels-B8324D?style=for-the-badge&logo=target&logoColor=white" alt="CRO" />
-  <img src="https://img.shields.io/badge/Technical%20SEO-16A34A?style=for-the-badge&logo=googlesearchconsole&logoColor=white" alt="Technical SEO" />
-  <img src="https://img.shields.io/badge/AI%20Ads%20Automation-111827?style=for-the-badge&logo=anthropic&logoColor=white" alt="AI Automation" />
-  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress" />
-  <img src="https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white" alt="WooCommerce" />
-  <img src="https://img.shields.io/badge/Shopify-95BF47?style=for-the-badge&logo=shopify&logoColor=white" alt="Shopify" />
+  <img src="https://img.shields.io/badge/Google%20Ads-111820?style=for-the-badge&logo=googleads&logoColor=34D399" alt="Google Ads" />
+  <img src="https://img.shields.io/badge/Meta%20Ads-111820?style=for-the-badge&logo=meta&logoColor=34D399" alt="Meta Ads" />
+  <img src="https://img.shields.io/badge/GA4-111820?style=for-the-badge&logo=googleanalytics&logoColor=FBBF24" alt="GA4" />
+  <img src="https://img.shields.io/badge/GTM-111820?style=for-the-badge&logo=googletagmanager&logoColor=34D399" alt="GTM" />
+  <img src="https://img.shields.io/badge/Server--Side%20CAPI-111820?style=for-the-badge&logo=googlecloud&logoColor=FBBF24" alt="Server-Side CAPI" />
+  <img src="https://img.shields.io/badge/Looker%20Studio-111820?style=for-the-badge&logo=looker&logoColor=34D399" alt="Looker Studio" />
+  <img src="https://img.shields.io/badge/CRO%20%26%20Funnels-111820?style=for-the-badge&logo=target&logoColor=FBBF24" alt="CRO & Funnels" />
+  <img src="https://img.shields.io/badge/Technical%20SEO-111820?style=for-the-badge&logo=googlesearchconsole&logoColor=34D399" alt="Technical SEO" />
+  <img src="https://img.shields.io/badge/AI%20Ads%20Automation-111820?style=for-the-badge&logo=anthropic&logoColor=FBBF24" alt="AI Ads Automation" />
+  <img src="https://img.shields.io/badge/WordPress-111820?style=for-the-badge&logo=wordpress&logoColor=34D399" alt="WordPress" />
+  <img src="https://img.shields.io/badge/WooCommerce-111820?style=for-the-badge&logo=woocommerce&logoColor=FBBF24" alt="WooCommerce" />
+  <img src="https://img.shields.io/badge/Shopify-111820?style=for-the-badge&logo=shopify&logoColor=34D399" alt="Shopify" />
 </div>
 
-### 💻 Programming & Development Stack
+<br />
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=js,ts,react,redux,nodejs,mongodb,tailwind,sass,bootstrap,html,css,wordpress,git,github&perline=7" alt="Programming Stack" />
@@ -119,14 +106,26 @@ flowchart LR
 ### 📊 GitHub Engineering Snapshot
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=imamhossainpro&theme=tokyonight" height="175" alt="GitHub Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=imamhossainpro&theme=tokyonight" height="175" alt="Repos Per Language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=imamhossainpro&theme=github_dark" height="175" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=imamhossainpro&theme=github_dark" height="175" alt="Repos Per Language" />
 </div>
 
 <div align="center">
   <br />
-  <img src="https://streak-stats.demolab.com?user=imamhossainpro&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=imamhossainpro&background=090D12&border=1F2E2A&stroke=1F2E2A&ring=10B981&fire=F59E0B&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=34D399&sideLabels=CBD5E1&dates=94A3B8&border_radius=10" alt="GitHub Streak" />
 </div>
+
+<!-- Optional: .github/workflows/snake.yml রান করার পর নিচের Emerald & Gold Snake সেকশন আনকমেন্ট করুন! -->
+<!--
+<div align="center">
+  <br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/imamhossainpro/imamhossainpro/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/imamhossainpro/imamhossainpro/output/github-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/imamhossainpro/imamhossainpro/output/github-snake-dark.svg" />
+  </picture>
+</div>
+-->
 
 ---
 
@@ -134,6 +133,8 @@ flowchart LR
 
 > Looking for a **Performance Marketer who can actually read code, debug DataLayers, fix Server-Side CAPI, optimize Landing Page CRO, and scale Paid Media profitably**? Let's connect on **[LinkedIn](https://www.linkedin.com/in/imamhossainpro/)**.
 
+<br />
+
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:14B8A6,50:0E7C7B,100:0B2E59&height=110&section=footer" width="100%" alt="Footer Wave" />
+  <img src="./assets/footer-banner.svg" width="100%" alt="Imam Hossain Footer" />
 </div>
