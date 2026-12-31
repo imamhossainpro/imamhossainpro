@@ -1,0 +1,150 @@
+<svg width="1200" height="325" viewBox="0 0 1200 325" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="325" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090D12"/>
+      <stop offset="55%" stop-color="#0D151B"/>
+      <stop offset="100%" stop-color="#0A1114"/>
+    </linearGradient>
+    <radialGradient id="glowEmerald" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(970 75) rotate(135) scale(370 230)">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGold" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(150 280) rotate(22) scale(320 190)">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.13"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="65%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="nameBar" x1="50" y1="0" x2="270" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="65%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="curveStroke" x1="748" y1="224" x2="1124" y2="148" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="65%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#FBBF24"/>
+    </linearGradient>
+    <linearGradient id="curveFill" x1="936" y1="145" x2="936" y2="232" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.01"/>
+    </linearGradient>
+    <pattern id="dotGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#94A3B8" fill-opacity="0.11"/>
+    </pattern>
+    <clipPath id="outerClip">
+      <rect x="2" y="2" width="1196" height="321" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace; }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; r: 4.5; }
+      50% { opacity: 0.45; r: 6.5; }
+    }
+    @keyframes drawLine {
+      0% { stroke-dashoffset: 520; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-2.5px); }
+    }
+    .pulse { animation: pulseDot 2.2s ease-in-out infinite; }
+    .curve-anim { stroke-dasharray: 520; stroke-dashoffset: 0; animation: drawLine 2.2s ease-out 1; }
+    .telemetry-card { animation: floatSlow 5.5s ease-in-out infinite; }
+  </style>
+
+  <!-- Outer Obsidian Canvas -->
+  <g clip-path="url(#outerClip)">
+    <rect x="2" y="2" width="1196" height="321" rx="18" fill="url(#bgGrad)"/>
+    <rect x="2" y="2" width="1196" height="321" fill="url(#dotGrid)"/>
+    <rect x="2" y="2" width="1196" height="321" fill="url(#glowEmerald)"/>
+    <rect x="2" y="2" width="1196" height="321" fill="url(#glowGold)"/>
+    <rect x="2" y="2" width="1196" height="3.5" fill="url(#accentBar)"/>
+  </g>
+  <rect x="2" y="2" width="1196" height="321" rx="18" stroke="#1F2E2A" stroke-width="1.5"/>
+
+  <!-- LEFT COLUMN: EXECUTIVE IDENTITY -->
+  <rect x="48" y="36" width="330" height="28" rx="14" fill="#0E1D19" stroke="#10B981" stroke-opacity="0.48" stroke-width="1"/>
+  <circle cx="66" cy="50" r="4.5" fill="#10B981" class="pulse"/>
+  <text x="80" y="54.5" class="mono" font-size="11.5" font-weight="600" fill="#A7F3D0" letter-spacing="0.6">OPEN TO GLOBAL REMOTE &amp; GCC ROLES</text>
+
+  <text x="48" y="120" class="sans" font-size="54" font-weight="800" fill="#F8FAFC" letter-spacing="-0.8">IMAM HOSSAIN</text>
+  <rect x="50" y="134" width="220" height="3.5" rx="2" fill="url(#nameBar)"/>
+
+  <text x="48" y="172" class="sans" font-size="22" font-weight="700" fill="#34D399">Performance Marketer  <tspan fill="#F59E0B">|</tspan>  Frontend + MarTech Engineer</text>
+
+  <text x="48" y="206" class="sans" font-size="15.5" font-weight="400" fill="#CBD5E1">Most marketers fear code; most developers ignore ROAS. I engineer both.</text>
+  <text x="48" y="228" class="sans" font-size="14" font-weight="400" fill="#94A3B8">Scaling Paid Media with First-Party Server-Side Tracking, CRO &amp; Modern Web Apps.</text>
+
+  <!-- 4 Cohesive Skill Chips (Obsidian + Emerald + Gold) -->
+  <g transform="translate(48, 254)">
+    <rect x="0" y="0" width="148" height="32" rx="8" fill="#11191E" stroke="#26363C"/>
+    <text x="74" y="20.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">Google &amp; Meta Ads</text>
+
+    <rect x="158" y="0" width="166" height="32" rx="8" fill="#0D201B" stroke="#10B981" stroke-opacity="0.6"/>
+    <text x="241" y="20.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#6EE7B7">GTM / GA4 Server-Side</text>
+
+    <rect x="334" y="0" width="150" height="32" rx="8" fill="#11191E" stroke="#26363C"/>
+    <text x="409" y="20.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#E2E8F0">React • TS • Node.js</text>
+
+    <rect x="494" y="0" width="128" height="32" rx="8" fill="#211B11" stroke="#F59E0B" stroke-opacity="0.6"/>
+    <text x="558" y="20.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#FDE68A">CRO &amp; AI Ops</text>
+  </g>
+
+  <!-- RIGHT COLUMN: LIVE GROWTH TELEMETRY -->
+  <g class="telemetry-card">
+    <rect x="716" y="32" width="440" height="260" rx="14" fill="#0D1419" fill-opacity="0.94" stroke="#213530" stroke-width="1.4"/>
+
+    <!-- Window Bar -->
+    <rect x="716" y="32" width="440" height="32" rx="14" fill="#131E24"/>
+    <rect x="716" y="50" width="440" height="14" fill="#131E24"/>
+    <circle cx="736" cy="48" r="4.2" fill="#475569"/>
+    <circle cx="752" cy="48" r="4.2" fill="#F59E0B"/>
+    <circle cx="768" cy="48" r="4.2" fill="#10B981"/>
+    <text x="936" y="52" text-anchor="middle" class="mono" font-size="11.5" font-weight="600" fill="#94A3B8">martech-engine.ts — live telemetry</text>
+
+    <!-- 3 Mini KPI Tiles -->
+    <rect x="734" y="78" width="128" height="52" rx="8" fill="#111C21" stroke="#1E332D"/>
+    <text x="746" y="96" class="mono" font-size="10" fill="#94A3B8">TARGET ROAS</text>
+    <text x="746" y="119" class="sans" font-size="20" font-weight="800" fill="#34D399">4.6x</text>
+    <text x="796" y="118" class="mono" font-size="10.5" font-weight="600" fill="#6EE7B7">+155%</text>
+
+    <rect x="872" y="78" width="132" height="52" rx="8" fill="#111C21" stroke="#1E332D"/>
+    <text x="884" y="96" class="mono" font-size="10" fill="#94A3B8">META CAPI EMQ</text>
+    <text x="884" y="119" class="sans" font-size="20" font-weight="800" fill="#F8FAFC">9.2</text>
+    <text x="920" y="118" class="mono" font-size="11" fill="#94A3B8">/ 10</text>
+
+    <rect x="1014" y="78" width="124" height="52" rx="8" fill="#1A1711" stroke="#4D3A19"/>
+    <text x="1026" y="96" class="mono" font-size="10" fill="#94A3B8">DATA LAYER</text>
+    <text x="1026" y="118" class="sans" font-size="17.5" font-weight="800" fill="#FBBF24">1st-Party</text>
+
+    <!-- Chart Frame -->
+    <rect x="734" y="142" width="404" height="94" rx="8" fill="#080D11" stroke="#1B2B28"/>
+    <line x1="746" y1="166" x2="1126" y2="166" stroke="#1F332E" stroke-width="0.8" stroke-dasharray="3 4"/>
+    <line x1="746" y1="191" x2="1126" y2="191" stroke="#1F332E" stroke-width="0.8" stroke-dasharray="3 4"/>
+    <line x1="746" y1="216" x2="1126" y2="216" stroke="#1F332E" stroke-width="0.8" stroke-dasharray="3 4"/>
+
+    <!-- Filled Area + Growth Curve -->
+    <path d="M 748 224 C 788 220, 812 211, 848 201 C 888 189, 916 194, 956 177 C 998 159, 1028 165, 1070 154 C 1092 148, 1106 152, 1122 149 L 1122 232 L 748 232 Z" fill="url(#curveFill)"/>
+    <path d="M 748 224 C 788 220, 812 211, 848 201 C 888 189, 916 194, 956 177 C 998 159, 1028 165, 1070 154 C 1092 148, 1106 152, 1122 149" stroke="url(#curveStroke)" stroke-width="3" stroke-linecap="round" fill="none" class="curve-anim"/>
+
+    <circle cx="848" cy="201" r="3.5" fill="#10B981"/>
+    <circle cx="956" cy="177" r="3.5" fill="#34D399"/>
+    <circle cx="1070" cy="154" r="3.5" fill="#F59E0B"/>
+    <circle cx="1122" cy="149" r="5" fill="#FBBF24" class="pulse"/>
+
+    <text x="748" y="157" class="mono" font-size="9.5" fill="#64748B">REVENUE &amp; CAPI ATTRIBUTION CURVE</text>
+
+    <!-- Bottom Terminal Strip -->
+    <rect x="734" y="246" width="404" height="32" rx="7" fill="#070B0E" stroke="#1B2B28"/>
+    <text x="746" y="266" class="mono" font-size="11" fill="#10B981">&gt;</text>
+    <text x="760" y="266" class="mono" font-size="11" fill="#E2E8F0">dataLayer.push({ <tspan fill="#34D399">event:</tspan> <tspan fill="#FDE68A">"purchase"</tspan>, <tspan fill="#34D399">roas:</tspan> <tspan fill="#34D399">4.6</tspan> });</text>
+  </g>
+</svg>
