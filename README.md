@@ -1,6 +1,6 @@
 <!-- Header Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B2E59,50:0E7C7B,100:14B8A6&height=210&section=header&text=Imam%20Hossain&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Performance%20Marketer%20%C3%97%20Frontend%20%26%20MarTech%20Developer&descAlignY=62&descSize=18" width="100%" alt="Imam Hossain Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B2E59,50:0E7C7B,100:14B8A6&height=210&section=header&text=Imam%20Hossain&fontSize=54&fontColor=ffffff&fontAlignY=36&desc=Performance%20Marketer%20%7C%20Frontend%20%2B%20MarTech%20Developer&descAlignY=58&descSize=17&animation=fadeIn" width="100%" alt="Imam Hossain Banner" />
 </div>
 
 <!-- Animated Tagline -->
@@ -72,10 +72,10 @@ const imamHossain = {
 
 ```mermaid
 flowchart LR
-    A["🎯 Paid Media<br/>Google • Meta • Shopping"] --> B["⚡ High-Speed Web<br/>React • WP/Woo • CRO"]
-    B --> C["📡 First-Party Data<br/>JS DataLayer • GTM • Stape CAPI"]
-    C --> D["📊 Attribution & AI<br/>GA4 • Looker • AI Automation"]
-    D --> E["📈 Scalable Growth<br/>Higher ROAS • Lower CPA"]
+    A["🎯 Paid Media<br/>Google & Meta Ads"] --> B["⚡ Web & CRO<br/>React • WP • Funnels"]
+    B --> C["📡 First-Party Data<br/>GTM • Stape CAPI"]
+    C --> D["📊 Analytics & AI<br/>GA4 • Looker • AI"]
+    D --> E["📈 Scalable Growth<br/>High ROAS • Low CPA"]
 ```
 
 ---
@@ -137,5 +137,3 @@ flowchart LR
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:14B8A6,50:0E7C7B,100:0B2E59&height=110&section=footer" width="100%" alt="Footer Wave" />
 </div>
-
-![Profile views](https://gpvc.arturio.dev/imamhossainpro)  
