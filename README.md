@@ -115,8 +115,6 @@ const imamHossain = {
   <img src="https://streak-stats.demolab.com?user=imamhossainpro&background=090D12&border=1F2E2A&stroke=1F2E2A&ring=10B981&fire=F59E0B&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=34D399&sideLabels=CBD5E1&dates=94A3B8&border_radius=10" alt="GitHub Streak" />
 </div>
 
-<!-- Optional: .github/workflows/snake.yml রান করার পর নিচের Emerald & Gold Snake সেকশন আনকমেন্ট করুন! -->
-<!--
 <div align="center">
   <br />
   <picture>
@@ -125,7 +123,6 @@ const imamHossain = {
     <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/imamhossainpro/imamhossainpro/output/github-snake-dark.svg" />
   </picture>
 </div>
--->
 
 ---
 
