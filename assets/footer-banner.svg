@@ -1,0 +1,22 @@
+<svg width="1200" height="86" viewBox="0 0 1200 86" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="footGrad" x1="0" y1="0" x2="1200" y2="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090D12"/>
+      <stop offset="50%" stop-color="#0E191B"/>
+      <stop offset="100%" stop-color="#121411"/>
+    </linearGradient>
+    <linearGradient id="footTop" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="60%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace; }
+  </style>
+  <rect x="2" y="2" width="1196" height="82" rx="14" fill="url(#footGrad)" stroke="#1F2E2A" stroke-width="1.3"/>
+  <rect x="2" y="2" width="1196" height="3" rx="1.5" fill="url(#footTop)"/>
+  <text x="600" y="38" text-anchor="middle" class="sans" font-size="16" font-weight="700" fill="#F8FAFC">Built with Clean Code, First-Party Data &amp; Revenue Focus</text>
+  <text x="600" y="62" text-anchor="middle" class="mono" font-size="11.5" fill="#6EE7B7">IMAM HOSSAIN  <tspan fill="#F59E0B">•</tspan>  PERFORMANCE MARKETING  ×  MARTECH &amp; WEB ENGINEERING</text>
+</svg>
