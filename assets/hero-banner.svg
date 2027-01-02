@@ -73,10 +73,10 @@
   <text x="34" y="106" class="sans" font-size="48" font-weight="800" fill="#FFFFFF" letter-spacing="-0.6">IMAM HOSSAIN</text>
   <rect x="36" y="118" width="205" height="3.5" rx="2" fill="url(#nameBar)"/>
 
-  <text x="34" y="152" class="sans" font-size="20.5" font-weight="700" fill="#34D399">Performance Marketer <tspan fill="#F59E0B">|</tspan> MarTech Engineer</text>
+  <text x="34" y="152" class="sans" font-size="19.5" font-weight="700" fill="#34D399">Performance Marketer <tspan fill="#F59E0B">×</tspan> MarTech Strategist</text>
 
-  <text x="34" y="182" class="sans" font-size="15" font-weight="500" fill="#E2E8F0">Most marketers fear code; most devs ignore ROAS.</text>
-  <text x="34" y="203" class="sans" font-size="15" font-weight="500" fill="#CBD5E1">I engineer both — Paid Media, Tracking &amp; Web Apps.</text>
+  <text x="34" y="182" class="sans" font-size="15" font-weight="600" fill="#F1F5F9">Scaling brands with Google/Meta Ads, CAPI &amp; CRO for ROAS.</text>
+  <text x="34" y="203" class="sans" font-size="14" font-weight="500" fill="#94A3B8">Bridging Modern Web Code &amp; First-Party Data into Growth.</text>
 
   <!-- 2x2 LARGE READABLE SKILL CHIPS -->
   <g transform="translate(34, 222)">
