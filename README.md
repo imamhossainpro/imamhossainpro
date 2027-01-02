@@ -10,7 +10,7 @@
   <a href="https://www.linkedin.com/in/imamhossainpro/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-111820?style=for-the-badge&logo=linkedin&logoColor=34D399" alt="LinkedIn" />
   </a>
-  <a href="https://www.facebook.com/imamhossai.Pro" target="_blank">
+  <a href="https://www.facebook.com/imamhossain.pro/" target="_blank">
     <img src="https://img.shields.io/badge/Facebook-111820?style=for-the-badge&logo=facebook&logoColor=34D399" alt="Facebook" />
   </a>
   <a href="https://github.com/imamhossainpro" target="_blank">
