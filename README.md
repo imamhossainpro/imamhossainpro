@@ -1,6 +1,6 @@
 <!-- Bespoke Animated Hero Banner — Option A: Obsidian × Electric Emerald & Champagne Gold -->
 <div align="center">
-  <img src="./assets/hero-banner.svg" width="100%" alt="Imam Hossain — Performance Marketer & Frontend/MarTech Engineer" />
+  <img src="./assets/hero-banner.svg" width="100%" alt="Imam Hossain — Performance Marketer × MarTech Strategist" />
 </div>
 
 <br />
@@ -10,7 +10,7 @@
   <a href="https://www.linkedin.com/in/imamhossainpro/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-111820?style=for-the-badge&logo=linkedin&logoColor=34D399" alt="LinkedIn" />
   </a>
-  <a href="https://www.facebook.com/imamhossain.pro/" target="_blank">
+  <a href="https://www.facebook.com/imamhossai.Pro" target="_blank">
     <img src="https://img.shields.io/badge/Facebook-111820?style=for-the-badge&logo=facebook&logoColor=34D399" alt="Facebook" />
   </a>
   <a href="https://github.com/imamhossainpro" target="_blank">
@@ -25,12 +25,12 @@
 
 ```ts
 const imamHossain = {
-  role: "Performance Marketer × Frontend & MarTech Engineer",
+  role: "Performance Marketer × MarTech Strategist",
+  mission: "Scaling brands with Google/Meta Ads, CAPI & CRO for ROAS",
   edge: "Most marketers fear code; most developers ignore ROAS. I engineer both.",
   paidMedia: ["Google Ads (Search, PMax, Shopping/GMC, Demand Gen)", "Meta Ads (Andromeda + CAPI)"],
   tracking: ["GTM Web & Server Container", "GA4 Ecommerce DataLayer", "Stape/GCP", "Consent Mode V2"],
   engineering: ["React", "Redux", "TypeScript", "JavaScript (ES6+)", "Node.js", "MongoDB", "Tailwind", "WP/Woo"],
-  focus: "Turning clean code, first-party data & AI automation into predictable ROAS",
 };
 ```
 
@@ -128,7 +128,7 @@ const imamHossain = {
 
 ### 🤝 Let's Build & Scale Together
 
-> Looking for a **Performance Marketer who can actually read code, debug DataLayers, fix Server-Side CAPI, optimize Landing Page CRO, and scale Paid Media profitably**? Let's connect on **[LinkedIn](https://www.linkedin.com/in/imamhossainpro/)**.
+> Ready to scale your brand with **Google/Meta Ads, Server-Side CAPI, CRO & Clean Web Engineering** for measurable **ROAS**? Let's connect on **[LinkedIn](https://www.linkedin.com/in/imamhossainpro/)**.
 
 <br />
 
